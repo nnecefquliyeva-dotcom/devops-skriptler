@@ -1,2 +1,2 @@
 #!/bin/bash
-echo "web server yoxlanilir"
+echo "database server yoxlanilir"
