@@ -1,1 +1,1 @@
-# Şirkətin DevOps alətləri
+# Şirkətin DevOps alətləri – Server yoxlama skriptləri
