@@ -9,3 +9,4 @@ Skripti ise salmaq ucun:
 
 chmod +x vaxt.sh
 ./vaxt.sh
+Bu layihəyə yeni komanda üzvü qoşuldu.
